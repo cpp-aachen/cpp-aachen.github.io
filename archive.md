@@ -12,6 +12,13 @@ Sofern vorhanden werden wir hier Folien, Links und weiteres Material über verga
   [<img alt="LinkedIn" height="16px" src="images/LinkedIn.png"/>](https://www.linkedin.com/in/john-franklin-rickard/)
 * Folien: [PDF](archive/2026-12-02/wg21_contracts.pdf)
 
+### WG21 and Contracts
+
+* Autor: Sven Johannsen
+  [<img alt="GitHub" height="16px" src="images/GitHub-light.png">](https://github.com/SvenJo/)
+  [<img alt="LinkedIn" height="16px" src="images/LinkedIn.png"/>](https://www.linkedin.com/in/sven-johannsen-09744a2b/)
+* Folien: [PDF](archive/2026-12-02/Language_Contract_Unicode_vs_Cpp.pdf)
+
 ## 2026-10-07
 
 ### How to KISS and be happy about it
