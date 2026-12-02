@@ -51,7 +51,7 @@ Sofern vorhanden werden wir hier Folien, Links und weiteres Material über verga
 
 ## 2026-04-15
 
-### Capture This
+### Capture This!
 
 * Autor: Markus Werle
   [<img alt="GitHub" height="16px" src="images/GitHub-light.png">](https://github.com/daixtrose)
@@ -105,7 +105,7 @@ Sofern vorhanden werden wir hier Folien, Links und weiteres Material über verga
 
 ## 2025-09-03
 
-### Dot. Dot. Dot
+### Dot. Dot. Dot.
 
 * Autor: Daniel Frey
   [<img alt="GitHub" height="16px" src="images/GitHub-light.png">](https://github.com/d-frey/)
