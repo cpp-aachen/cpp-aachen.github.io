@@ -5,22 +5,18 @@ Außerdem soll mit den Vorträgen das Wissen von und um C++ erweitert werden kö
 
 # Termine
 
-Das nächste Treffen findet am **Mittwoch, den 2. Dezember 2026** statt.
-Wir treffen uns ab **18.30 Uhr** bei [**Nexburg**](https://nexburg.com/), die Vorträge beginnen ab 19.00 Uhr.
+Das nächste Treffen findet am **Mittwoch, den 3. Februar 2027** statt.
+Wir treffen uns ab **18.30 Uhr** bei [**ModuleWorks**](https://www.moduleworks.com/), die Vorträge beginnen ab 19.00 Uhr.
 
 Geplante Vorträge:
 
-* **WG21 - Contract Drama** (John Franklin Rickard)
-* **Language Contract - Unicode vs. C++** (Sven Johannsen)
-* **gRPC - Contracts at Work** (Markus Werle)
-* **GDB - for Contractors** (Michael Becker)
+* *TBD*
 
 Ort der Veranstaltung:
 
-[**Nexburg**](https://nexburg.com/) (ehemals Utimaco)  
-Germanusstraße 4  
-52080 Aachen  
-Eingang: Alt-Haarener Straße 36
+[**ModuleWorks**](https://www.moduleworks.com/)  
+Henricistraße 50-52  
+52072 Aachen
 
 Weitere Informationen über [Meetup](https://www.meetup.com/de-DE/C-User-Gruppe-Aachen).
 
@@ -86,7 +82,7 @@ Die Usergruppe findet reihum, bzw. je nach Verfügbarkeit statt bei:
 
 ## Nexburg
 
-[**Nexburg**](https://nexburg.com/) (ehemals Utimaco)  
+[**Nexburg**](https://nexburg.com/)  
 Germanusstraße 4  
 52080 Aachen  
 Eingang: Alt-Haarener Straße 36
@@ -99,7 +95,7 @@ Henricistraße 50-52
 
 ## SLB
 
-[**SLB**](https://www.slb.com/) (ehemals Schlumberger)  
+[**SLB**](https://www.slb.com/)  
 Ritterstraße 23  
 52072 Aachen
 
